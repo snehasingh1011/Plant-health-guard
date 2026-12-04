@@ -1,0 +1,140 @@
+{
+  "applets": [{
+    "lastAccessTime": "2026-11-25T18:31:33.898997Z",
+    "firstAccessTime": "2026-10-26T16:10:03.204228Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "353508fb-cf32-486c-9e04-9244f2a2f893"
+      }
+    },
+    "name": "Remix Kisan-Rog - Smart Agriculture \u0026 Leaf Disease Detection",
+    "description": "Smart farm monitoring, PlantVillage leaf disease diagnosis, IoT Tinkercad sensor integration, and 22 Indian scheduled languages support."
+  }, {
+    "lastAccessTime": "2026-10-26T16:06:40.607433Z",
+    "firstAccessTime": "2026-10-26T16:06:40.607433Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "0ed439ab-d885-48e6-a30b-c02d33d69d59"
+      }
+    },
+    "name": "Kisan-Rog - Smart Agriculture \u0026 Leaf Disease Detection",
+    "description": "Smart farm monitoring, PlantVillage leaf disease diagnosis, IoT Tinkercad sensor integration, and 22 Indian scheduled languages support.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-10-21T15:48:16.091722Z",
+    "firstAccessTime": "2026-10-16T10:12:09.538103Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "e1a22ba5-deca-4742-8079-57dd539560a8"
+      }
+    },
+    "name": "Kisan Rog Nidan - Krishi Nidan Engine",
+    "description": "Strict, verified agricultural diagnostic and plant disease dosage lookup engine."
+  }, {
+    "lastAccessTime": "2026-10-19T17:29:48.139376Z",
+    "firstAccessTime": "2026-10-16T09:39:51.853919Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "827cfe57-409e-4240-9f52-f223f7d20b72"
+      }
+    },
+    "name": "Krishi Salah - Real Soil Crop Recommender",
+    "description": "Expert agricultural scientist and smart crop recommendation assistant based strictly on verified real soil testing reports (N, P, K, pH) for Indian farmers."
+  }, {
+    "lastAccessTime": "2026-10-19T17:15:38.709643Z",
+    "firstAccessTime": "2026-10-15T16:51:08.402832Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "8ed8651b-30be-459a-bef6-1cc5de2fba50"
+      }
+    },
+    "name": "AgriAdvisor Pro - AI Plant Doctor \u0026 ICAR Fertilizer Calculator",
+    "description": "Production-grade agricultural advisor with AI leaf disease diagnosis, scientific ICAR NPK fertilizer calculation engine, split dosage schedules, and multilingual farmer support.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-10-15T17:48:48.466222Z",
+    "firstAccessTime": "2026-10-15T16:59:15.899655Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "7f887f0e-4685-434b-8cf2-ab21b06930c5"
+      }
+    },
+    "name": "AgriSmart AI – Intelligent Farming Assistant",
+    "description": "Smart agriculture platform offering AI plant disease detection, crop recommendations, soil health analysis, live agro-weather forecasts, and an interactive agronomy assistant."
+  }, {
+    "lastAccessTime": "2026-08-29T15:17:47.714516Z",
+    "firstAccessTime": "2026-08-29T14:45:26.816974Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "78eb697e-98cc-418a-83af-0628e29446bb"
+      }
+    },
+    "name": "Bulk Email Sender",
+    "description": "Production-ready Bulk Email Sender with parallel batching, live progress monitoring, and Python Streamlit engine."
+  }, {
+    "lastAccessTime": "2026-07-27T22:05:44.843069Z",
+    "firstAccessTime": "2026-07-27T20:30:08.102554Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "e35374aa-fd27-4f34-adc5-32a8babfb6dc"
+      }
+    },
+    "name": "Remix AIVOA - Complaints Module",
+    "description": "AI-Powered Customer Complaint Management System for the pharmaceutical manufacturing industry",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-07-27T20:35:03.565532Z",
+    "firstAccessTime": "2026-07-27T17:08:19.791188Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "3293bc61-32ff-4c81-a5c5-cae9878aabb3"
+      }
+    },
+    "name": "AIVOA  complaints module",
+    "description": "AI-Powered Customer Complaint Management System for Pharmaceutical Manufacturing with zero-hallucination document extraction, automated risk assessment, and Redux state management.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-07-27T15:19:03.485213Z",
+    "firstAccessTime": "2026-07-27T14:47:59.171093Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "44e0bfe3-8bf2-4fdb-bb59-96886665ce9e"
+      }
+    },
+    "name": "QR Attendance System",
+    "description": "Smart QR-based attendance tracking system architecture with user roles, attendance sessions, and analytics."
+  }, {
+    "lastAccessTime": "2026-07-27T14:47:38.801859Z",
+    "firstAccessTime": "2026-07-27T14:12:41.933606Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "0da07c77-b162-43ff-bc69-59072bb669c2"
+      }
+    },
+    "name": "QR Code Based Attendance Management System",
+    "description": "Comprehensive role-based QR code attendance system with camera scanner, encrypted tokens, analytics, and Django project files.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-07-03T15:12:56.111405Z",
+    "firstAccessTime": "2026-07-03T14:45:01.515351Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "a16f698e-ae4b-41a4-a94f-d6c0518e4975"
+      }
+    },
+    "name": "Latest Job Search Agent",
+    "description": "An AI-powered job finder that searches live Google search indexes to fetch the latest job listings of any kind with direct apply links and custom compatibility scores."
+  }]
+}

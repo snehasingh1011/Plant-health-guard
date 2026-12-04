@@ -1,0 +1,14 @@
+{
+  "applets": [{
+    "lastAccessTime": "2026-11-30T22:37:35.294981Z",
+    "firstAccessTime": "2026-11-30T22:37:35.294981Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "353508fb-cf32-486c-9e04-9244f2a2f893"
+      }
+    },
+    "name": "Remix Kisan-Rog - Smart Agriculture \u0026 Leaf Disease Detection",
+    "description": "Smart farm monitoring, PlantVillage leaf disease diagnosis, IoT Tinkercad sensor integration, and 22 Indian scheduled languages support."
+  }]
+}
